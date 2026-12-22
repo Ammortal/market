@@ -1,0 +1,632 @@
+@font-face {
+    font-family: "Etude";
+    src: url(./fonts/Etude-Noire-Light.ttf);
+}
+
+@font-face {
+    font-family: "Etude bold";
+    src: url(./fonts/Etude-Noire-Bold.ttf);
+}
+
+body {
+    background-color: #FFF9F0;
+    margin: 0 auto;
+}
+
+
+.header {
+    font-family: "Etude";
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    align-items: center;
+    background-color: #4f2c02;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    justify-self: start;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 200px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+.menu {
+
+    justify-self: center;
+    font-size: 25px;
+    text-align: center;
+}
+
+.a1 {
+    color: white;
+    border-right: 1px solid white;
+    padding-right: 20px;
+    text-decoration: none;
+}
+
+.cont {
+    border: 1px solid #4f2c02;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.contacti {
+    justify-self: center;
+    display: flex;
+    flex-direction: none;
+    font-size: 25px;
+
+}
+
+.contacti a {
+    color: white;
+    text-decoration: none;
+}
+
+.contacti a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+@media(max-width:500px) {
+    .menu {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        text-decoration: none;
+
+    }
+}
+
+@media(max-width:500px) {
+    .contacti {
+        display: flex;
+        font-size: 20px;
+        display: none;
+    }
+}
+
+@media(max-width:500px) {
+    .a1 {
+        border-right: none;
+        padding-right: 0px;
+    }
+}
+
+
+main {
+    width: 100%;
+}
+
+.g1 {
+    background-image: url(./photo/fon1.png);
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.3);
+}
+
+.content1 {
+    padding-top: 70px;
+    padding-left: 30px;
+    width: 80%;
+    color: white;
+}
+
+.content1 h1 {
+    font-size: 60px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-family: "Etude bold";
+}
+
+.content1 p {
+    font-size: 40px;
+    margin-bottom: 40px;
+    width: 60%;
+    font-family: "Etude";
+}
+
+.knopka {
+    display: inline-block;
+    background-color: #e3c9a9;
+    color: #4f2c02;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Etude bold";
+    font-size: 20px;
+    margin-top: 100px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+}
+
+.knopka:hover {
+    background-color: #ffead1
+}
+
+
+@media(max-width:500px) {
+    .knopka {
+        margin-top: 0px;
+    }
+}
+
+@media(max-width:500px) {
+    .content1 h1 {
+        font-size: 6vw;
+    }
+}
+
+@media(max-width:500px) {
+    .content1 p {
+        font-size: 4vw;
+    }
+}
+
+.g2 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    background-color: #FFF9F0;
+}
+
+.catalog {
+    font-family: "Etude";
+    text-align: center;
+    font-size: 40px;
+    color: #4f2c02;
+    margin-bottom: 50px;
+}
+
+.kartochki {
+    display: grid;
+    width: 75%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.catalog-card {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    text-decoration: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.catalog-card:hover {
+    transform: translateY(-5px);
+}
+
+.img2 {
+    aspect-ratio: 16 / 10;
+    display: block;
+}
+
+.card-text {
+    background-color: #4f2c02;
+    padding: 20px;
+}
+
+.catalog-card h3 {
+    font-size: 20px;
+    font-family: "Etude bold";
+    color: #FFF9F0;
+}
+
+.catalog-card p {
+    font-size: 15px;
+    font-family: "Etude";
+    color: #FFF9F0;
+
+}
+
+@media(max-width:500px) {
+    .kartochki {
+        grid-template-columns: 1fr;
+        width: 85%;
+    }
+}
+
+@media(max-width:500px) {
+    .catalog-card p {
+        font-size: 10px;
+    }
+}
+
+@media(max-width:500px) {
+    .catalog-card h3 {
+        font-size: 15px;
+    }
+}
+
+.banner {
+    position: relative;
+    height: 300px;
+    margin: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    display: flex;
+    width: 100%;
+    animation: scroll 30s linear infinite;
+}
+
+.slider img {
+    height: 100%;
+    width: 500px;
+    object-fit: cover;
+}
+
+.banner h2 {
+    position: relative;
+    z-index: 3;
+    color: white;
+    font-family: "Etude bold";
+    font-size: 40px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+.about {
+    padding: 60px;
+    display: grid;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 40px;
+    font-family: "Etude bold";
+    color: #381f01;
+}
+
+.all-text {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: start;
+    font-family: "Etude";
+    color: #381f01;
+}
+
+.text1 p {
+    font-size: 30px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card {
+    color: #FFF9F0;
+    background-color: #4f2c02;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.card:hover {
+    background-color: #381f01;
+}
+
+.card p {
+    font-size: 30px;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+@media(max-width: 500px) {
+    .about {
+        grid-template-columns: 100%;
+        grid-template-rows: 0fr 1fr;
+    }
+
+    .banner {
+        height: 200px;
+        margin: 20px;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .all-text {
+        grid-template-columns: 100%;
+        grid-template-rows: 0fr 0fr;
+    }
+
+    .text1 p {
+        font-size: 15px;
+    }
+
+    .about h2 {
+        font-size: 30px;
+    }
+
+    .card p {
+        font-size: 15px
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+.galereya {
+    padding: 60px;
+}
+
+.title {
+    font-family: "Etude";
+    font-size: 40px;
+    text-align: center;
+    color: #4f2c02;
+    margin-bottom: 40px;
+}
+
+.photog {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    align-items: center;
+}
+
+.photog img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3 ease, box-shadow 0, 3s ease;
+    border-radius: 8px;
+}
+
+.photog img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 1);
+    z-index: 2;
+    position: relative;
+}
+
+@media(max-width:500px) {
+    .photog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.footer {
+    font-family: "Etude";
+}
+
+.forma {
+    background-color: #4f2c02;
+    padding: 60px;
+}
+
+.forma h2 {
+    color: #FFF9F0;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: end;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 20px;
+    color: #dfdfdf
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #FFF9F0;
+    font-size: 15px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    height: 44px;
+}
+
+
+
+.submit {
+     font-family: "Etude bold";
+     color: #4f2c02;
+    padding: 0px;
+    border-radius: 10px;
+    border: none;
+    background-color: #FFF9F0;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    height: 44px;
+    width: 50%;
+}
+
+.submit:hover {
+    background-color: #c9c5be;
+}
+
+.checkbox {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 15px;
+    color: #888;
+}
+
+.checkbox label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.bottom {
+    background-color: #FFF9F0;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info p {
+    margin: 10px;
+    font-size: 15px;
+    color: #4f2c02;
+}
+
+.privaci a {
+    color: #4f2c02;
+}
+
+.info a {
+    color: #4f2c02;
+}
+
+.privaci a {
+    text-decoration: underline;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.tel,
+.email {
+    color: #4f2c02;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.tel:hover,
+.email:hover {
+    color: #351d01;
+}
+
+.sot{
+    margin-top: 10px;
+}
+.set{
+    width: 50px;
+    height: 50px;
+}
+.set img{
+    width: 50px;
+    height: 50px;
+}
+.dzen{
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+@media(max-width: 500px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .message-group {
+        grid-column: 100%;
+    }
+
+    .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        font-size: 10px;
+    }
+
+    .contacts {
+        font-size: 10px;
+        align-items: flex-start;
+    }
+}
+
+.knopka {
+    animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+    }
+
+    50% {
+        transform: scale(1.06);
+        box-shadow: 0 0 0 15px rgba(255, 255, 255, 0)
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rdba(255, 255, 255, 0);
+    }
+}
